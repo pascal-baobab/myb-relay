@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: myb-relay
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: RELAY_SECRET
+        sync: false

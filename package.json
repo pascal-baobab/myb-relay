@@ -1,0 +1,16 @@
+{
+  "name": "myb-relay",
+  "version": "1.0.0",
+  "description": "Socket.IO relay server for MYB-CHAT — dumb pipe, no business logic",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
